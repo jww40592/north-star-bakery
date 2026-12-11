@@ -110,3 +110,15 @@ footer p { margin: 0; }
   .inquiry { flex: 2; }
   .contact-layout { align-items: flex-start; }
 }
+
+/* Touchstone 4: favorites and form feedback, using the existing palette. */
+[hidden] { display: none !important; }
+.favorite-options { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1rem; }
+.favorite-options button { flex: 1 1 220px; text-align: left; }
+.favorite-options button[aria-pressed="true"] { background: var(--cream); color: var(--brown); border-color: var(--brown); }
+.saved-list, .form-note { background: var(--cream); border-left: 4px solid var(--gold); padding: .85rem 1rem; border-radius: .25rem; }
+.saved-list ul { padding-left: 1.25rem; margin: .5rem 0 1rem; }
+.saved-list li { margin-bottom: .35rem; }
+.field-error { font-weight: bold; font-size: .9rem; margin: .25rem 0 .5rem; }
+[aria-invalid="true"] { border: 2px solid var(--brown); background: var(--cream); }
+.form-note { margin-top: .8rem; }

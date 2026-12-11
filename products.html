@@ -7,6 +7,7 @@
    Products | North Star Bakery
   </title>
   <link href="styles.css" rel="stylesheet"/>
+  <script src="script.js" defer></script>
  </head>
  <body class="products-page">
   <header>
@@ -85,6 +86,19 @@
      </p>
     </section>
    </div>
+   <section id="favorites" aria-labelledby="favorites-heading" hidden>
+    <h2 id="favorites-heading">Your Favorites &amp; Preorder List</h2>
+    <p>Save treats you like and bring your list to the preorder form.</p>
+    <div id="favorite-options" class="favorite-options"></div>
+    <div class="saved-list">
+     <h3 id="favorite-count" aria-live="polite">Saved favorites (0)</h3>
+     <ul id="favorite-list"></ul>
+     <p id="favorite-empty">No favorites saved yet.</p>
+     <p id="storage-note" role="status"></p>
+     <a class="button" href="contact.html">Continue to preorder</a>
+    </div>
+   </section>
+   <noscript><p>Enable JavaScript to save a favorites list.</p></noscript>
    <p>
     <a class="button" href="contact.html">
      Request a preorder or product information

@@ -7,6 +7,7 @@
    Contact and Preorders | North Star Bakery
   </title>
   <link href="styles.css" rel="stylesheet"/>
+  <script src="script.js" defer></script>
  </head>
  <body class="contact-page">
   <header>
@@ -65,7 +66,8 @@
       Fields marked required must be completed. This is a demo form;
         it does not send requests to the bakery. Use sample data only.
      </p>
-     <form action="contact.html" method="get">
+     <form id="preorder-form" action="contact.html" method="get">
+      <p id="prefill-note" class="form-note" role="status" hidden></p>
       <fieldset>
        <legend>
         Your contact information
@@ -73,11 +75,13 @@
        <label for="name">
         Name (required)
        </label>
-       <input id="name" name="name" required="" type="text"/>
+       <input id="name" aria-describedby="name-error" name="name" required="" type="text"/>
+       <p class="field-error" id="name-error" hidden></p>
        <label for="email">
         Email (required)
        </label>
-       <input id="email" name="email" required="" type="email"/>
+       <input id="email" aria-describedby="email-error" name="email" required="" type="email"/>
+       <p class="field-error" id="email-error" hidden></p>
       </fieldset>
       <fieldset>
        <legend>
@@ -86,7 +90,7 @@
        <label for="request">
         Request type (required)
        </label>
-       <select id="request" name="request" required="">
+       <select id="request" aria-describedby="request-error" name="request" required="">
         <option value="">
          Select a request type
         </option>
@@ -97,14 +101,17 @@
          General question
         </option>
        </select>
+       <p class="field-error" id="request-error" hidden></p>
        <label for="pickup">
         Pickup date (for preorders)
        </label>
-       <input id="pickup" name="pickup" type="date"/>
+       <input id="pickup" aria-describedby="pickup-error" name="pickup" type="date"/>
+       <p class="field-error" id="pickup-error" hidden></p>
        <label for="details">
         Item details or question (required)
        </label>
-       <textarea id="details" name="details" required="" rows="4"></textarea>
+       <textarea id="details" aria-describedby="details-error" name="details" required="" minlength="10" rows="4"></textarea>
+       <p class="field-error" id="details-error" hidden></p>
        <label for="allergies">
         Allergy notes (optional)
        </label>
@@ -113,6 +120,7 @@
       <button type="submit">
        Submit request
       </button>
+      <p id="form-status" class="form-note" role="status" hidden></p>
      </form>
     </section>
    </div>
