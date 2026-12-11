@@ -1,54 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | North Star Bakery</title>
-</head>
-<body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Home | North Star Bakery
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body class="index-page">
   <header>
-    <img src="media/bakery-logo_c.png" alt="North Star Bakery logo" width="160">
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact &amp; Preorders</a></li>
-      </ul>
-    </nav>
+   <a class="brand" href="index.html">
+    <img alt="North Star Bakery logo" src="media/bakery-logo_c.png" width="160"/>
+    <span>
+     North Star Bakery
+    </span>
+   </a>
+   <nav aria-label="Main navigation">
+    <ul>
+     <li>
+      <a aria-current="page" href="index.html">
+       Home
+      </a>
+     </li>
+     <li>
+      <a href="products.html">
+       Products
+      </a>
+     </li>
+     <li>
+      <a href="about.html">
+       About Us
+      </a>
+     </li>
+     <li>
+      <a href="contact.html">
+       Contact &amp; Preorders
+      </a>
+     </li>
+    </ul>
+   </nav>
   </header>
   <main>
-    <h1>Welcome to North Star Bakery</h1>
-    <p>Stop in for fresh baked goods made with care.</p>
+   <div class="intro">
+    <h1>
+     Welcome to North Star Bakery
+    </h1>
+    <p>
+     Stop in for fresh baked goods made with care.
+    </p>
     <section>
-      <h2>What We're Known For</h2>
-      <p>Handmade breads, pastries and cakes for everyday treats
-        and special celebrations.</p>
+     <h2>
+      What We're Known For
+     </h2>
+     <p>
+      Handmade breads, pastries and cakes for everyday treats
+        and special celebrations.
+     </p>
+    </section>
+   </div>
+   <section class="feature">
+    <h2>
+     Featured Item of the Week: Chocolate Chip Cookies
+    </h2>
+    <div class="feature-layout">
+     <picture>
+      <source height="300" media="(min-width: 700px)" srcset="media/bakery-feature-large_c.png" width="600"/>
+      <img alt="Trays of cookies and pastries in a bakery display case" height="280" src="media/bakery-feature-small_c.png" width="280"/>
+     </picture>
+     <div class="feature-copy">
+      <p>
+       Try our cookies or browse our selection of breads, pastries and cakes.
+      </p>
+      <a class="button" href="products.html">
+       Browse our products
+      </a>
+     </div>
+    </div>
+   </section>
+   <div class="info-layout">
+    <section>
+     <h2>
+      Visit Us
+     </h2>
+     <p>
+      123 Main Street, open Tuesday-Saturday, 7 AM-3 PM.
+     </p>
     </section>
     <section>
-      <h2>Featured Item of the Week: Chocolate Chip Cookies</h2>
-      <picture>
-        <source media="(min-width: 700px)"
-          srcset="media/bakery-feature-large_c.png" width="600" height="300">
-        <img src="media/bakery-feature-small_c.png" width="280" height="280"
-          alt="Trays of cookies and pastries in a bakery display case">
-      </picture>
-      <p>Try our cookies or <a href="products.html">browse our products</a>.</p>
+     <h2>
+      Listen to Our Welcome Message
+     </h2>
+     <audio controls="">
+      <source src="media/bakery-welcome_c.mp3" type="audio/mpeg"/>
+      Your browser does not support audio.
+      <a href="media/bakery-welcome_c.mp3">
+       Download the welcome message
+      </a>
+      .
+     </audio>
+     <p>
+      We welcome neighbors to explore our bakery and fresh treats.
+     </p>
     </section>
-    <section>
-      <h2>Visit Us</h2>
-      <p>123 Main Street, open Tuesday-Saturday, 7 AM-3 PM.</p>
-      <h2>Listen to Our Welcome Message</h2>
-      <audio controls>
-        <source src="media/bakery-welcome_c.mp3" type="audio/mpeg">
-        Your browser does not support audio.
-        <a href="media/bakery-welcome_c.mp3">Download the welcome message</a>.
-      </audio>
-      <p>We welcome neighbors to explore our bakery and fresh treats.</p>
-    </section>
+   </div>
   </main>
   <footer>
-    <p>North Star Bakery | Freshly baked for our community.</p>
+   <p>
+    North Star Bakery | Freshly baked for our community.
+   </p>
   </footer>
-</body>
+ </body>
 </html>

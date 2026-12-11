@@ -1,62 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact and Preorders | North Star Bakery</title>
-</head>
-<body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Contact and Preorders | North Star Bakery
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body class="contact-page">
   <header>
-    <img src="media/bakery-logo_c.png" alt="North Star Bakery logo" width="160">
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html" aria-current="page">Contact &amp; Preorders</a></li>
-      </ul>
-    </nav>
+   <a class="brand" href="index.html">
+    <img alt="North Star Bakery logo" src="media/bakery-logo_c.png" width="160"/>
+    <span>
+     North Star Bakery
+    </span>
+   </a>
+   <nav aria-label="Main navigation">
+    <ul>
+     <li>
+      <a href="index.html">
+       Home
+      </a>
+     </li>
+     <li>
+      <a href="products.html">
+       Products
+      </a>
+     </li>
+     <li>
+      <a href="about.html">
+       About Us
+      </a>
+     </li>
+     <li>
+      <a aria-current="page" href="contact.html">
+       Contact &amp; Preorders
+      </a>
+     </li>
+    </ul>
+   </nav>
   </header>
   <main>
-    <h1>Contact and Preorder Requests</h1>
-    <section>
-      <h2>Location and Hours</h2>
-      <p>123 Main Street | Tuesday-Saturday, 7 AM-3 PM</p>
-      <p>Closed Sunday and Monday.</p>
+   <h1>
+    Contact and Preorder Requests
+   </h1>
+   <div class="contact-layout">
+    <section class="location">
+     <h2>
+      Location and Hours
+     </h2>
+     <p>
+      123 Main Street | Tuesday-Saturday, 7 AM-3 PM
+     </p>
+     <p>
+      Closed Sunday and Monday.
+     </p>
     </section>
-    <section>
-      <h2>Send an Inquiry</h2>
-      <p>Fields marked required must be completed. This is a demo form;
-        it does not send requests to the bakery. Use sample data only.</p>
-      <form action="contact.html" method="get">
-        <fieldset>
-          <legend>Your contact information</legend>
-          <label for="name">Name (required)</label>
-          <input id="name" name="name" type="text" required><br>
-          <label for="email">Email (required)</label>
-          <input id="email" name="email" type="email" required>
-        </fieldset>
-        <fieldset>
-          <legend>Request details</legend>
-          <label for="request">Request type (required)</label>
-          <select id="request" name="request" required>
-            <option value="">Select a request type</option>
-            <option value="preorder">Preorder</option>
-            <option value="question">General question</option>
-          </select><br>
-          <label for="pickup">Pickup date (for preorders)</label>
-          <input id="pickup" name="pickup" type="date"><br>
-          <label for="details">Item details or question (required)</label>
-          <textarea id="details" name="details" rows="4" required></textarea><br>
-          <label for="allergies">Allergy notes (optional)</label>
-          <textarea id="allergies" name="allergies" rows="3"></textarea>
-        </fieldset>
-        <button type="submit">Submit request</button>
-      </form>
+    <section class="inquiry">
+     <h2>
+      Send an Inquiry
+     </h2>
+     <p>
+      Fields marked required must be completed. This is a demo form;
+        it does not send requests to the bakery. Use sample data only.
+     </p>
+     <form action="contact.html" method="get">
+      <fieldset>
+       <legend>
+        Your contact information
+       </legend>
+       <label for="name">
+        Name (required)
+       </label>
+       <input id="name" name="name" required="" type="text"/>
+       <label for="email">
+        Email (required)
+       </label>
+       <input id="email" name="email" required="" type="email"/>
+      </fieldset>
+      <fieldset>
+       <legend>
+        Request details
+       </legend>
+       <label for="request">
+        Request type (required)
+       </label>
+       <select id="request" name="request" required="">
+        <option value="">
+         Select a request type
+        </option>
+        <option value="preorder">
+         Preorder
+        </option>
+        <option value="question">
+         General question
+        </option>
+       </select>
+       <label for="pickup">
+        Pickup date (for preorders)
+       </label>
+       <input id="pickup" name="pickup" type="date"/>
+       <label for="details">
+        Item details or question (required)
+       </label>
+       <textarea id="details" name="details" required="" rows="4"></textarea>
+       <label for="allergies">
+        Allergy notes (optional)
+       </label>
+       <textarea id="allergies" name="allergies" rows="3"></textarea>
+      </fieldset>
+      <button type="submit">
+       Submit request
+      </button>
+     </form>
     </section>
+   </div>
   </main>
   <footer>
-    <p>North Star Bakery | Freshly baked for our community.</p>
+   <p>
+    North Star Bakery | Freshly baked for our community.
+   </p>
   </footer>
-</body>
+ </body>
 </html>

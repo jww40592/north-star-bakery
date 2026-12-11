@@ -1,0 +1,112 @@
+/* Shared North Star Bakery design: mobile first. */
+:root {
+  --cream: #FFF5E6;
+  --brown: #4A2C20;
+  --gold: #B77936;
+  --white: #FFFFFF;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--brown);
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 5%;
+  background: var(--white);
+  border-bottom: 4px solid var(--gold);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.brand img { width: 76px; height: auto; }
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .4rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+nav a {
+  display: block;
+  padding: .55rem .8rem;
+  border-radius: .3rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+nav a[aria-current="page"], nav a:hover { background: var(--brown); color: var(--white); }
+a { color: var(--brown); text-underline-offset: .2em; }
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible, audio:focus-visible {
+  outline: 3px solid var(--brown);
+  outline-offset: 3px;
+}
+main { width: min(100%, 1120px); margin: 0 auto; padding: 1.5rem 1rem 2.5rem; flex: 1; }
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.25; margin: 0 0 .7rem; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.1rem; }
+p { margin: 0 0 1rem; }
+section { background: var(--white); border-top: 3px solid var(--gold); border-radius: .5rem; padding: 1.25rem; margin-bottom: 1rem; min-width: 0; }
+section > :last-child { margin-bottom: 0; }
+.intro { margin-bottom: 1rem; }
+.intro section { background: transparent; border: 0; padding: 0; }
+img { max-width: 100%; height: auto; border-radius: .35rem; }
+picture { display: block; }
+picture img { display: block; width: 100%; }
+figure { margin: 0; }
+figcaption { margin-top: .5rem; font-size: .95rem; font-style: italic; }
+.feature-layout, .info-layout, .product-layout, .bread-layout, .story-layout, .contact-layout { display: flex; flex-direction: column; gap: 1rem; }
+.info-layout > section, .product-layout > section, .contact-layout > section { margin-bottom: 0; }
+.info-layout, .product-layout, .contact-layout { margin-bottom: 1rem; }
+.bread-layout img { display: block; width: 100%; max-width: 340px; margin-bottom: .5rem; }
+.story-layout img { width: 100%; max-width: 440px; align-self: flex-start; }
+audio { width: 100%; max-width: 100%; }
+.button, button { display: inline-block; background: var(--brown); color: var(--white); border: 2px solid var(--brown); padding: .7rem 1rem; border-radius: .35rem; font: inherit; font-weight: bold; text-decoration: none; cursor: pointer; }
+.button:hover, button:hover { background: var(--cream); color: var(--brown); }
+fieldset { min-width: 0; border: 2px solid var(--gold); border-radius: .35rem; margin: 0 0 1.25rem; padding: 1rem; }
+legend { font-weight: bold; padding: 0 .4rem; }
+label { display: block; font-weight: bold; margin: .65rem 0 .25rem; }
+input, select, textarea { display: block; width: 100%; min-width: 0; border: 1px solid var(--brown); border-radius: .25rem; background: var(--white); color: var(--brown); font: inherit; padding: .65rem; }
+textarea { resize: vertical; }
+footer { background: var(--brown); color: var(--white); text-align: center; padding: 1.25rem 1rem; }
+footer p { margin: 0; }
+/* Larger screens: arrange related content side by side. */
+@media (min-width: 768px) {
+  header { flex-direction: row; justify-content: space-between; }
+  main { padding: 2rem 2rem 3rem; }
+  h1 { font-size: 2.65rem; }
+  h2 { font-size: 1.5rem; }
+  section { padding: 1.5rem; }
+  .feature-layout, .info-layout, .bread-layout, .story-layout, .contact-layout { flex-direction: row; gap: 1.5rem; }
+  .feature-layout { align-items: center; }
+  .feature-layout picture { flex: 2; min-width: 0; }
+  .feature-copy { flex: 1; min-width: 0; }
+  .info-layout > section, .bread-layout > div, .bread-layout > figure { flex: 1; min-width: 0; }
+  .product-layout { flex-direction: row; flex-wrap: wrap; gap: 1.5rem; }
+  .product-layout > section { flex: 1 1 40%; }
+  .product-layout > .bread-card { flex-basis: 100%; }
+  .story-layout { align-items: center; }
+  .story-layout img { width: 48%; }
+  .location { flex: 1; }
+  .inquiry { flex: 2; }
+  .contact-layout { align-items: flex-start; }
+}

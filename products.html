@@ -1,48 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Products | North Star Bakery</title>
-</head>
-<body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Products | North Star Bakery
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body class="products-page">
   <header>
-    <img src="media/bakery-logo_c.png" alt="North Star Bakery logo" width="160">
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="products.html" aria-current="page">Products</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact &amp; Preorders</a></li>
-      </ul>
-    </nav>
+   <a class="brand" href="index.html">
+    <img alt="North Star Bakery logo" src="media/bakery-logo_c.png" width="160"/>
+    <span>
+     North Star Bakery
+    </span>
+   </a>
+   <nav aria-label="Main navigation">
+    <ul>
+     <li>
+      <a href="index.html">
+       Home
+      </a>
+     </li>
+     <li>
+      <a aria-current="page" href="products.html">
+       Products
+      </a>
+     </li>
+     <li>
+      <a href="about.html">
+       About Us
+      </a>
+     </li>
+     <li>
+      <a href="contact.html">
+       Contact &amp; Preorders
+      </a>
+     </li>
+    </ul>
+   </nav>
   </header>
   <main>
-    <h1>Our Baked Goods</h1>
-    <p>Enjoy a fresh treat or plan a preorder for a special occasion.</p>
-    <section>
-      <h2>Breads ($5-$12)</h2>
-      <img src="media/bakery-bread_c.png" width="280"
-        alt="Assorted round and oval crusty loaves in a bakery display">
-      <p>Choose from sourdough, country loaves and sandwich breads.</p>
+   <h1>
+    Our Baked Goods
+   </h1>
+   <p>
+    Enjoy a fresh treat or plan a preorder for a special occasion.
+   </p>
+   <div class="product-layout">
+    <section class="bread-card">
+     <h2>
+      Breads ($5-$12)
+     </h2>
+     <div class="bread-layout">
+      <div class="bread-copy">
+       <img alt="Assorted round and oval crusty loaves in a bakery display" src="media/bakery-bread_c.png" width="280"/>
+       <p>
+        Choose from sourdough, country loaves and sandwich breads.
+       </p>
+      </div>
       <figure>
-        <img src="media/bakery-signature-loaf_c.png" width="280"
-          alt="A round, flour-dusted crusty loaf resting on a cloth">
-        <figcaption>Our Signature Loaf is a handmade, rustic bread.</figcaption>
+       <img alt="A round, flour-dusted crusty loaf resting on a cloth" src="media/bakery-signature-loaf_c.png" width="280"/>
+       <figcaption>
+        Our Signature Loaf is a handmade, rustic bread.
+       </figcaption>
       </figure>
+     </div>
     </section>
     <section>
-      <h2>Pastries ($3-$6)</h2>
-      <p>Enjoy cookies, croissants and seasonal pastries.</p>
+     <h2>
+      Pastries ($3-$6)
+     </h2>
+     <p>
+      Enjoy cookies, croissants and seasonal pastries.
+     </p>
     </section>
     <section>
-      <h2>Cakes ($25-$60)</h2>
-      <p>Celebrate birthdays and gatherings with made-to-order cakes.</p>
+     <h2>
+      Cakes ($25-$60)
+     </h2>
+     <p>
+      Celebrate birthdays and gatherings with made-to-order cakes.
+     </p>
     </section>
-    <p><a href="contact.html">Request a preorder or product information</a>.</p>
+   </div>
+   <p>
+    <a class="button" href="contact.html">
+     Request a preorder or product information
+    </a>
+    .
+   </p>
   </main>
   <footer>
-    <p>North Star Bakery | Freshly baked for our community.</p>
+   <p>
+    North Star Bakery | Freshly baked for our community.
+   </p>
   </footer>
-</body>
+ </body>
 </html>
